@@ -23,8 +23,9 @@
     "metadataObject": "projects/BAI-001/project.json"
   },
   "apiContract": {
-    "mockProvider": "pocketbase-compatible",
+    "mockProvider": "pocketbase",
+    "localMockApiUrl": "http://mock-api.b-ai.local/api/collections",
+    "curlVehicles": "curl -H 'Host: mock-api.b-ai.local' http://127.0.0.1/api/collections/vehicles/records",
     "entities": ["vehicles", "tour_packages", "bookings"]
   }
 }
-

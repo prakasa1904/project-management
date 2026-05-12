@@ -3,21 +3,21 @@ info:
   title: BAI-001 OK Car Lombok Mock API
   version: 0.1.0
 servers:
-  - url: http://mock-api.b-ai.local/projects/BAI-001
+  - url: http://mock-api.b-ai.local/api/collections
 paths:
-  /vehicles:
+  /vehicles/records:
     get:
       summary: List rentable vehicles
       responses:
         "200":
           description: Vehicle list
-  /tour-packages:
+  /tour_packages/records:
     get:
       summary: List tour and transfer packages
       responses:
         "200":
           description: Tour package list
-  /bookings:
+  /bookings/records:
     post:
       summary: Create booking request
       responses:

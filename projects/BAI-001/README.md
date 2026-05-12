@@ -14,6 +14,12 @@ https://www.okcarlomboktransport.com/
 curl -H 'Host: okcar.sites.b-ai.local' http://127.0.0.1/
 ```
 
+## Mock API
+
+```bash
+curl -H 'Host: mock-api.b-ai.local' http://127.0.0.1/api/collections/vehicles/records
+```
+
 For browser access, configure wildcard local DNS for:
 
 ```text

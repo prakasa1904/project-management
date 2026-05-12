@@ -6,6 +6,8 @@
   "targetDesignUrl": "https://www.okcarlomboktransport.com/",
   "localPreviewUrl": "http://okcar.sites.b-ai.local/",
   "curlPreview": "curl -H 'Host: okcar.sites.b-ai.local' http://127.0.0.1/",
+  "localMockApiUrl": "http://mock-api.b-ai.local/api/collections",
+  "curlMockVehicles": "curl -H 'Host: mock-api.b-ai.local' http://127.0.0.1/api/collections/vehicles/records",
   "minio": {
     "bucket": "b-ai-web",
     "htmlObject": "projects/BAI-001/index.html",
