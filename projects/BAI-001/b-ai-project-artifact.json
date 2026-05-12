@@ -1,0 +1,30 @@
+{
+  "id": "BAI-001",
+  "slug": "okcar-lombok-transport",
+  "title": "OK Car Lombok Transport",
+  "status": "published-preview",
+  "projectManagement": {
+    "provider": "github",
+    "repository": "https://github.com/prakasa1904/project-management",
+    "path": "projects/BAI-001",
+    "futureJiraKey": "BAI-001"
+  },
+  "targetDesign": {
+    "url": "https://www.okcarlomboktransport.com/",
+    "notes": "Lombok transport landing page with navigation, vehicle packages, WhatsApp booking CTAs, and travel-service positioning."
+  },
+  "domains": {
+    "preview": "preview.b-ai.local",
+    "published": "okcar.sites.b-ai.local"
+  },
+  "storage": {
+    "bucket": "b-ai-web",
+    "htmlObject": "projects/BAI-001/index.html",
+    "metadataObject": "projects/BAI-001/project.json"
+  },
+  "apiContract": {
+    "mockProvider": "pocketbase-compatible",
+    "entities": ["vehicles", "tour_packages", "bookings"]
+  }
+}
+

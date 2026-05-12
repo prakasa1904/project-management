@@ -1,0 +1,20 @@
+{
+  "id": "BAI-001",
+  "slug": "okcar-lombok-transport",
+  "title": "OK Car Lombok Transport",
+  "status": "published-preview",
+  "targetDesignUrl": "https://www.okcarlomboktransport.com/",
+  "localPreviewUrl": "http://okcar.sites.b-ai.local/",
+  "curlPreview": "curl -H 'Host: okcar.sites.b-ai.local' http://127.0.0.1/",
+  "minio": {
+    "bucket": "b-ai-web",
+    "htmlObject": "projects/BAI-001/index.html",
+    "metadataObject": "projects/BAI-001/project.json"
+  },
+  "workflow": {
+    "productTask": "Created in GitHub repo as Jira replacement",
+    "designerNotes": "See design/ui-ux.md",
+    "schemaContract": "See contracts/database.schema.json and contracts/api.openapi.yaml",
+    "productionGate": "Developer review required before production domain activation"
+  }
+}
